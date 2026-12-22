@@ -6,17 +6,92 @@ export type YearlySpecies = { year: number; species: number };
 
 export const birds: Bird[] = [
   {
+    "name": "Brown-eared Bulbul",
+    "scientific": "Hypsipetes amaurotis",
+    "encounters": 14,
+    "first": "2026-11-05",
+    "latest": "2026-11-19",
+    "regions": [
+      "Kansai",
+      "Seoul",
+      "Tokyo"
+    ],
+    "blurb": "A noisy gray bulbul with a chestnut ear patch and a long tail, common in Japanese parks and gardens."
+  },
+  {
     "name": "Eurasian Tree Sparrow",
     "scientific": "Passer montanus",
-    "encounters": 8,
+    "encounters": 13,
     "first": "2026-06-20",
-    "latest": "2026-07-02",
+    "latest": "2026-11-26",
     "regions": [
       "Guangdong",
       "Hong Kong",
+      "Seoul",
+      "Shanghai",
+      "Tokyo",
       "Yunnan"
     ],
     "blurb": "A rufous-capped sparrow with a black cheek spot, often moving in noisy flocks."
+  },
+  {
+    "name": "Light-vented Bulbul",
+    "scientific": "Pycnonotus sinensis",
+    "encounters": 10,
+    "first": "2026-11-08",
+    "latest": "2026-11-26",
+    "regions": [
+      "Jiangsu",
+      "Seoul",
+      "Shanghai"
+    ],
+    "blurb": "A lively olive bulbul with a black head and a white patch at the back of its crown."
+  },
+  {
+    "name": "House Finch",
+    "scientific": "Haemorhous mexicanus",
+    "encounters": 8,
+    "first": "2026-04-16",
+    "latest": "2026-10-04",
+    "regions": [
+      "California"
+    ],
+    "blurb": "A social, streaky finch; males wear rosy color around the face and breast."
+  },
+  {
+    "name": "Spotted Dove",
+    "scientific": "Spilopelia chinensis",
+    "encounters": 7,
+    "first": "2026-11-20",
+    "latest": "2026-11-26",
+    "regions": [
+      "Jiangsu",
+      "Shanghai"
+    ],
+    "blurb": "A pinkish-brown dove with a black collar dotted in white on the back of its neck."
+  },
+  {
+    "name": "Coal Tit",
+    "scientific": "Periparus ater",
+    "encounters": 6,
+    "first": "2026-11-06",
+    "latest": "2026-11-06",
+    "regions": [
+      "Seoul"
+    ],
+    "blurb": "A tiny tit with a black cap and bib, white cheeks and a white patch on the back of its neck."
+  },
+  {
+    "name": "Oriental Magpie",
+    "scientific": "Pica serica",
+    "encounters": 5,
+    "first": "2026-11-05",
+    "latest": "2026-11-23",
+    "regions": [
+      "Jiangsu",
+      "Seoul"
+    ],
+    "blurb": "A long-tailed black-and-white magpie with a blue-green gloss on its wings and tail."
   },
   {
     "name": "American Robin",
@@ -30,15 +105,37 @@ export const birds: Bird[] = [
     "blurb": "A gray-brown thrush with a warm orange belly that runs and pauses across lawns."
   },
   {
-    "name": "House Finch",
-    "scientific": "Haemorhous mexicanus",
+    "name": "Anna's Hummingbird",
+    "scientific": "Calypte anna",
     "encounters": 4,
-    "first": "2026-04-16",
-    "latest": "2026-05-22",
+    "first": "2026-05-03",
+    "latest": "2026-12-11",
     "regions": [
       "California"
     ],
-    "blurb": "A social, streaky finch; males wear rosy color around the face and breast."
+    "blurb": "A green-and-gray hummingbird; males flash an iridescent rose-pink crown and throat."
+  },
+  {
+    "name": "White-crowned Sparrow",
+    "scientific": "Zonotrichia leucophrys",
+    "encounters": 4,
+    "first": "2026-05-03",
+    "latest": "2026-12-11",
+    "regions": [
+      "California"
+    ],
+    "blurb": "Bold black-and-white head stripes and a sweet whistled opening make it distinctive."
+  },
+  {
+    "name": "Asian Tit",
+    "scientific": "Parus cinereus",
+    "encounters": 3,
+    "first": "2026-11-05",
+    "latest": "2026-11-07",
+    "regions": [
+      "Seoul"
+    ],
+    "blurb": "A crisp gray-and-white tit with a black cap and a black stripe running down its chest."
   },
   {
     "name": "Blyth's Leaf Warbler",
@@ -63,37 +160,144 @@ export const birds: Bird[] = [
     "blurb": "A ground-feeding sparrow with a pale bill and white outer tail feathers."
   },
   {
-    "name": "White-crowned Sparrow",
-    "scientific": "Zonotrichia leucophrys",
+    "name": "Marsh Tit",
+    "scientific": "Poecile palustris",
     "encounters": 3,
-    "first": "2026-05-03",
-    "latest": "2026-05-27",
+    "first": "2026-11-06",
+    "latest": "2026-11-07",
     "regions": [
-      "California"
+      "Seoul"
     ],
-    "blurb": "Bold black-and-white head stripes and a sweet whistled opening make it distinctive."
-  },
-  {
-    "name": "Anna's Hummingbird",
-    "scientific": "Calypte anna",
-    "encounters": 2,
-    "first": "2026-05-03",
-    "latest": "2026-08-18",
-    "regions": [
-      "California"
-    ],
-    "blurb": "A green-and-gray hummingbird; males flash an iridescent rose-pink crown and throat."
+    "blurb": "A plain brown-gray tit with a glossy black cap and a small black bib."
   },
   {
     "name": "Red-whiskered Bulbul",
     "scientific": "Pycnonotus jocosus",
-    "encounters": 2,
+    "encounters": 3,
     "first": "2026-06-25",
-    "latest": "2026-06-25",
+    "latest": "2026-11-22",
     "regions": [
+      "Shanghai",
       "Yunnan"
     ],
     "blurb": "A tall-crested songbird with red cheek and undertail patches, often seen in pairs."
+  },
+  {
+    "name": "Song Sparrow",
+    "scientific": "Melospiza melodia",
+    "encounters": 3,
+    "first": "2024-03-27",
+    "latest": "2026-12-11",
+    "regions": [
+      "California"
+    ],
+    "blurb": "A heavily streaked sparrow of brushy edges, with songs that vary across its range."
+  },
+  {
+    "name": "Swinhoe's White-eye",
+    "scientific": "Zosterops simplex",
+    "encounters": 3,
+    "first": "2026-06-20",
+    "latest": "2026-11-22",
+    "regions": [
+      "Guangdong",
+      "Shanghai"
+    ],
+    "blurb": "A small olive-yellow bird with a bright white eyering, active from understory to canopy."
+  },
+  {
+    "name": "White Wagtail",
+    "scientific": "Motacilla alba",
+    "encounters": 3,
+    "first": "2026-11-15",
+    "latest": "2026-11-23",
+    "regions": [
+      "Jiangsu",
+      "Kansai",
+      "Tokyo"
+    ],
+    "blurb": "A black, white and gray wagtail that walks briskly and pumps its long tail."
+  },
+  {
+    "name": "Black Kite",
+    "scientific": "Milvus migrans",
+    "encounters": 2,
+    "first": "2026-11-17",
+    "latest": "2026-11-17",
+    "regions": [
+      "Kansai"
+    ],
+    "blurb": "A brown raptor with a shallow notched tail that circles over cities, rivers and harbors."
+  },
+  {
+    "name": "Common Kingfisher",
+    "scientific": "Alcedo atthis",
+    "encounters": 2,
+    "first": "2026-11-07",
+    "latest": "2026-11-17",
+    "regions": [
+      "Kansai",
+      "Seoul"
+    ],
+    "blurb": "A small kingfisher in electric blue and orange that dives headfirst from waterside perches."
+  },
+  {
+    "name": "Eurasian Coot",
+    "scientific": "Fulica atra",
+    "encounters": 2,
+    "first": "2026-11-17",
+    "latest": "2026-11-17",
+    "regions": [
+      "Kansai"
+    ],
+    "blurb": "A round black waterbird with a white bill and forehead shield, often diving in open water."
+  },
+  {
+    "name": "House Sparrow",
+    "scientific": "Passer domesticus",
+    "encounters": 2,
+    "first": "2026-04-13",
+    "latest": "2026-09-25",
+    "regions": [
+      "California",
+      "Ontario"
+    ],
+    "blurb": "A chunky, stout-billed sparrow closely tied to buildings, streets, and human activity."
+  },
+  {
+    "name": "Long-tailed Tit",
+    "scientific": "Aegithalos caudatus",
+    "encounters": 2,
+    "first": "2026-11-06",
+    "latest": "2026-11-08",
+    "regions": [
+      "Seoul"
+    ],
+    "blurb": "A tiny round tit with a very long tail, traveling in chattering family flocks."
+  },
+  {
+    "name": "Oriental Magpie-Robin",
+    "scientific": "Copsychus saularis",
+    "encounters": 2,
+    "first": "2026-11-20",
+    "latest": "2026-11-23",
+    "regions": [
+      "Jiangsu",
+      "Shanghai"
+    ],
+    "blurb": "A black-and-white songbird that cocks its tail and sings rich, varied songs from low perches."
+  },
+  {
+    "name": "Red-flanked Bluetail",
+    "scientific": "Tarsiger cyanurus",
+    "encounters": 2,
+    "first": "2026-11-12",
+    "latest": "2026-11-20",
+    "regions": [
+      "Seoul",
+      "Shanghai"
+    ],
+    "blurb": "A small chat with a blue tail and orange flanks; females and young birds are olive-brown."
   },
   {
     "name": "Ring-billed Gull",
@@ -108,15 +312,27 @@ export const birds: Bird[] = [
     "blurb": "A sociable, medium-sized gull named for the black band around its yellow bill."
   },
   {
-    "name": "Song Sparrow",
-    "scientific": "Melospiza melodia",
+    "name": "Warbling White-eye",
+    "scientific": "Zosterops japonicus",
     "encounters": 2,
-    "first": "2024-03-27",
-    "latest": "2026-05-03",
+    "first": "2026-11-17",
+    "latest": "2026-11-18",
     "regions": [
-      "California"
+      "Tokyo"
     ],
-    "blurb": "A heavily streaked sparrow of brushy edges, with songs that vary across its range."
+    "blurb": "A small yellow-green bird with a bold white eye ring, often sipping nectar from blossoms."
+  },
+  {
+    "name": "Yellow-browed Warbler",
+    "scientific": "Phylloscopus inornatus",
+    "encounters": 2,
+    "first": "2026-11-12",
+    "latest": "2026-11-25",
+    "regions": [
+      "Seoul",
+      "Shanghai"
+    ],
+    "blurb": "A tiny olive leaf warbler with a long pale eyebrow and two pale wing bars."
   },
   {
     "name": "Allen's Hummingbird",
@@ -128,6 +344,17 @@ export const birds: Bird[] = [
       "California"
     ],
     "blurb": "A compact coppery-and-green hummingbird of coastal scrub, with narrow outer tail feathers."
+  },
+  {
+    "name": "American Crow",
+    "scientific": "Corvus brachyrhynchos",
+    "encounters": 1,
+    "first": "2026-10-03",
+    "latest": "2026-10-03",
+    "regions": [
+      "California"
+    ],
+    "blurb": "A glossy all-black crow that walks with confidence and talks in loud, carrying caws."
   },
   {
     "name": "Barn Swallow",
@@ -174,15 +401,92 @@ export const birds: Bird[] = [
     "blurb": "A tiny acrobat with a black cap and bib, white cheeks, and familiar chick-a-dee calls."
   },
   {
-    "name": "House Sparrow",
-    "scientific": "Passer domesticus",
+    "name": "Black-crowned Night Heron",
+    "scientific": "Nycticorax nycticorax",
     "encounters": 1,
-    "first": "2026-04-13",
-    "latest": "2026-04-13",
+    "first": "2026-10-22",
+    "latest": "2026-10-22",
     "regions": [
-      "Ontario"
+      "California"
     ],
-    "blurb": "A chunky, stout-billed sparrow closely tied to buildings, streets, and human activity."
+    "blurb": "A stocky heron with a black cap and back, red eyes and long white head plumes; busiest at dusk."
+  },
+  {
+    "name": "California Scrub-Jay",
+    "scientific": "Aphelocoma californica",
+    "encounters": 1,
+    "first": "2026-12-07",
+    "latest": "2026-12-07",
+    "regions": [
+      "California"
+    ],
+    "blurb": "A bold blue-and-gray jay with a pale throat and a habit of burying acorns for later."
+  },
+  {
+    "name": "Canada Goose",
+    "scientific": "Branta canadensis",
+    "encounters": 1,
+    "first": "2026-09-04",
+    "latest": "2026-09-04",
+    "regions": [
+      "California"
+    ],
+    "blurb": "A large brown goose with a black neck and a white chinstrap, honking in V-shaped flocks."
+  },
+  {
+    "name": "Crested Goshawk",
+    "scientific": "Lophospiza trivirgata",
+    "encounters": 1,
+    "first": "2026-11-25",
+    "latest": "2026-11-25",
+    "regions": [
+      "Shanghai"
+    ],
+    "blurb": "A forest hawk with a gray head, a short crest and rufous barring across a pale chest."
+  },
+  {
+    "name": "Crested Myna",
+    "scientific": "Acridotheres cristatellus",
+    "encounters": 1,
+    "first": "2026-11-24",
+    "latest": "2026-11-24",
+    "regions": [
+      "Shanghai"
+    ],
+    "blurb": "A black myna with a tuft of feathers above its ivory bill and white flashes in its wings."
+  },
+  {
+    "name": "Eurasian Wigeon",
+    "scientific": "Mareca penelope",
+    "encounters": 1,
+    "first": "2026-11-17",
+    "latest": "2026-11-17",
+    "regions": [
+      "Kansai"
+    ],
+    "blurb": "A dabbling duck; males have a chestnut head with a creamy forehead stripe and a whistling call."
+  },
+  {
+    "name": "Gadwall",
+    "scientific": "Mareca strepera",
+    "encounters": 1,
+    "first": "2026-11-15",
+    "latest": "2026-11-15",
+    "regions": [
+      "Kansai"
+    ],
+    "blurb": "A finely patterned gray-brown duck with a black rear and a small white wing patch."
+  },
+  {
+    "name": "Gray Wagtail",
+    "scientific": "Motacilla cinerea",
+    "encounters": 1,
+    "first": "2026-11-18",
+    "latest": "2026-11-18",
+    "regions": [
+      "Tokyo"
+    ],
+    "blurb": "A slender gray-and-yellow wagtail that bobs its very long tail beside fast streams."
   },
   {
     "name": "Lesser Goldfinch",
@@ -207,6 +511,17 @@ export const birds: Bird[] = [
     "blurb": "A compact diving bird of reed-edged wetlands, with rusty neck sides in breeding plumage."
   },
   {
+    "name": "Mourning Dove",
+    "scientific": "Zenaida macroura",
+    "encounters": 1,
+    "first": "2026-10-03",
+    "latest": "2026-10-03",
+    "regions": [
+      "California"
+    ],
+    "blurb": "A slender tan dove with black wing spots and a long pointed tail; its soft cooing sounds mournful."
+  },
+  {
     "name": "Orange-crowned Warbler",
     "scientific": "Leiothlypis celata",
     "encounters": 1,
@@ -219,7 +534,7 @@ export const birds: Bird[] = [
   },
   {
     "name": "Pacific Wren",
-    "scientific": "Troglodytes pacificus",
+    "scientific": "Nannus pacificus",
     "encounters": 1,
     "first": "2026-05-13",
     "latest": "2026-05-13",
@@ -262,6 +577,28 @@ export const birds: Bird[] = [
     "blurb": "A richly barred woodland hawk with checkered wings and a rising, whistled call."
   },
   {
+    "name": "Rose-ringed Parakeet",
+    "scientific": "Psittacula krameri",
+    "encounters": 1,
+    "first": "2026-11-18",
+    "latest": "2026-11-18",
+    "regions": [
+      "Tokyo"
+    ],
+    "blurb": "A bright green parakeet with a long tail and a red bill; males wear a thin black-and-rose neck ring."
+  },
+  {
+    "name": "Savannah Sparrow",
+    "scientific": "Passerculus sandwichensis",
+    "encounters": 1,
+    "first": "2026-12-11",
+    "latest": "2026-12-11",
+    "regions": [
+      "California"
+    ],
+    "blurb": "A streaky brown sparrow of open fields, often with a touch of yellow above the eye."
+  },
+  {
     "name": "Spotted Towhee",
     "scientific": "Pipilo maculatus",
     "encounters": 1,
@@ -284,17 +621,6 @@ export const birds: Bird[] = [
     "blurb": "A dark-crested blue jay of evergreen forests, known for bold curiosity and varied calls."
   },
   {
-    "name": "Swinhoe's White-eye",
-    "scientific": "Zosterops simplex",
-    "encounters": 1,
-    "first": "2026-06-20",
-    "latest": "2026-06-20",
-    "regions": [
-      "Guangdong"
-    ],
-    "blurb": "A small olive-yellow bird with a bright white eyering, active from understory to canopy."
-  },
-  {
     "name": "Western Bluebird",
     "scientific": "Sialia mexicana",
     "encounters": 1,
@@ -315,13 +641,24 @@ export const birds: Bird[] = [
       "California"
     ],
     "blurb": "A bright yellow, restless warbler; males wear a small black cap."
+  },
+  {
+    "name": "Yellow-rumped Warbler",
+    "scientific": "Setophaga coronata",
+    "encounters": 1,
+    "first": "2026-10-26",
+    "latest": "2026-10-26",
+    "regions": [
+      "California"
+    ],
+    "blurb": "A gray-brown warbler with a bright yellow rump patch, common in winter flocks."
   }
 ];
 
 export const journeys: Journey[] = [
   {
     "name": "California",
-    "count": 31,
+    "count": 47,
     "tone": "clay",
     "x": 16.5,
     "y": 27.1
@@ -360,6 +697,41 @@ export const journeys: Journey[] = [
     "tone": "rose",
     "x": 78.2,
     "y": 36.2
+  },
+  {
+    "name": "Shanghai",
+    "count": 24,
+    "tone": "plum",
+    "x": 79.5,
+    "y": 30.7
+  },
+  {
+    "name": "Jiangsu",
+    "count": 6,
+    "tone": "teal",
+    "x": 78.8,
+    "y": 29.6
+  },
+  {
+    "name": "Seoul",
+    "count": 30,
+    "tone": "ink",
+    "x": 80.2,
+    "y": 26.7
+  },
+  {
+    "name": "Kansai",
+    "count": 13,
+    "tone": "sand",
+    "x": 82.8,
+    "y": 28.4
+  },
+  {
+    "name": "Tokyo",
+    "count": 8,
+    "tone": "fern",
+    "x": 83.7,
+    "y": 27.9
   }
 ];
 
@@ -374,14 +746,14 @@ export const yearlyNewSpecies: YearlySpecies[] = [
   },
   {
     "year": 2026,
-    "species": 25
+    "species": 54
   }
 ];
 
 export const aviaryStats = {
-  "species": 28,
-  "encounters": 51,
-  "regions": 6,
+  "species": 57,
+  "encounters": 148,
+  "regions": 11,
   "firstDate": "2024-03-27",
-  "latestDate": "2026-08-18"
+  "latestDate": "2026-12-11"
 };

@@ -22,8 +22,8 @@ test("server-renders the Aviary experience", async () => {
   const html = await response.text();
   assert.match(html, /THE AVIARY/);
   assert.match(html, /Birds I.ve met/);
-  assert.match(html, />28<\/b><small>species<\/small>/);
-  assert.match(html, />51<\/b><small>encounters<\/small>/);
+  assert.match(html, />57<\/b><small>species<\/small>/);
+  assert.match(html, />148<\/b><small>encounters<\/small>/);
   assert.match(html, /World map showing broad regions where birds were encountered/);
   assert.match(html, /Search the canopy/);
   assert.match(html, /Cornell Lab/);
