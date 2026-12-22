@@ -154,10 +154,148 @@ export const drawings = {
     under: tail("#5f5a50", 40, CREAM),
     clip: breast("#ebe6da", 120, 132, 32, 38) + streaks("#5f5a50", [[110, 124], [128, 120], [116, 142], [134, 140]]) + `<ellipse cx="102" cy="122" rx="8" ry="6" fill="#e3c44a"/>` + `<ellipse cx="58" cy="140" rx="10" ry="8" fill="#e3c44a"/>`,
     wingExtra: bars(CREAM, [110, 122]), eye: { ring: CREAM } },
+
+  // ---- The 28 birds already on the Aviary (redrawn 22 Dec 2026, replacing the old portraits) ----
+  "allens-hummingbird": { body: "#6f8a5e", wing: "#3f4c3c", beak: { len: 0 },
+    under: tail("#c8743e", 28),
+    clip: belly("#c8743e", 150, 44, 24) + cheek("#d4552e", 124, 98, 24, 12) + `<path d="M104 114 Q126 124 150 112" stroke="${CREAM}" stroke-width="8" fill="none"/>`,
+    over: `<path d="M140 81 L196 86 L140 89 Z" fill="${INK}"/>`, wingShape: true },
+  "american-robin": { body: "#5f5a55", wing: "#4f4a46", beak: { len: 15, color: "#e2b23a" },
+    under: tail("#3a3735", 46),
+    clip: hood("#33312f", 64, 36) + breast("#c96a35", 120, 132, 36, 42) + belly(CREAM, 164, 22, 10),
+    eye: { ring: "#e9e4d8" } },
+  "annas-hummingbird": { body: "#6f8a5e", wing: "#3f4c3c", beak: { len: 0 },
+    under: tail("#3f4c3c", 30),
+    clip: cheek("#b3416e", 126, 84, 34, 34) + `<path d="M104 104 Q126 128 146 102 L146 120 Q122 136 100 116 Z" fill="#8f2f57"/>` + belly("#cfcbb8", 148, 34, 20),
+    over: `<path d="M140 81 L196 86 L140 89 Z" fill="${INK}"/>`, wingShape: true },
+  "barn-swallow": { body: "#2f4f86", wing: "#26406e", beak: { len: 9, color: INK },
+    under: forkTail("#26406e", 74),
+    clip: breast("#e8c9a5", 120, 138, 34, 38) + cheek("#b65a35", 128, 102, 18, 10) + `<ellipse cx="142" cy="74" rx="6" ry="5" fill="#b65a35"/>` },
+  "bewicks-wren": { body: "#8a7a6a", wing: "#7a6a5a", beak: { len: 15, color: "#3a3330" },
+    under: `<path d="M58 132 L34 86 L48 82 L70 128 Z" fill="#7a6a5a"/><path d="M38 92 l12 -3 M42 102 l12 -3 M46 112 l12 -3" stroke="#3a3330" stroke-width="2.5"/>`,
+    clip: breast("#dcd8d0", 120, 134, 32, 38) + brow(CREAM, 6),
+    wingExtra: bars("#5e5246", [104, 114, 124, 134]) },
+  "black-capped-chickadee": { body: "#8c9087", wing: "#9da197", beak: { len: 10, color: INK },
+    under: tail("#6e726a", 36),
+    clip: cap("#232527", 80) + cheek(CREAM, 118, 96, 28, 13) + bib("#232527", 124) + belly("#d9c39d", 150, 36, 20) + breast("#eee7d8", 124, 140, 20, 20),
+    wingExtra: bars(CREAM, [102, 114, 126]) },
+  "black-phoebe": { body: "#2e2f33", wing: "#3a3b40", beak: { len: 14, color: INK },
+    under: tail("#2e2f33", 46),
+    clip: belly("#f1eee8", 156, 30, 22) + breast("#f1eee8", 124, 156, 18, 16),
+    wingExtra: bars("#7d7f84", [110, 122]) },
+  "blyths-leaf-warbler": { body: "#8f9c55", wing: "#7d8a48", beak: { len: 12, color: "#3a3a36" },
+    under: tail("#7d8a48", 36),
+    clip: breast("#ece8cf", 120, 136, 34, 36) + brow("#e7e0a6", 5) + eyeStripe("#4f5636", 3) + `<path d="M96 56 Q118 50 140 58" stroke="#d7d39a" stroke-width="4" fill="none"/>`,
+    wingExtra: bars("#e7e0a6", [110]) },
+  "dark-eyed-junco": { body: "#8a6a50", wing: "#7a5d46", beak: { len: 12, color: "#e3b8a8" },
+    under: tail("#2f3033", 44, CREAM),
+    clip: hood("#2f3033", 74, 44) + belly("#f1eee8", 160, 30, 18) + `<ellipse cx="96" cy="138" rx="18" ry="16" fill="#c9a083"/>` },
+  "eurasian-tree-sparrow": { body: "#9a7b60", wing: "#8a5f43", beak: { len: 12, color: INK },
+    under: tail("#6f5644", 34),
+    clip: breast("#d9d1c3", 120, 134, 34, 38) + cap("#8a4a2c", 80) + cheek(CREAM, 118, 98, 26, 13) + `<ellipse cx="116" cy="98" rx="6" ry="5" fill="${INK}"/>` + bib(INK, 112),
+    wingExtra: bars(CREAM, [114]) + `<path d="M66 100 l16 18 M78 96 l16 18" stroke="#3a2a20" stroke-width="3" stroke-linecap="round"/>` },
+  "house-finch": { body: "#8a7a6a", wing: "#7a6a5a", beak: { len: 13, color: "#9c8f84" },
+    under: tail("#6f6152", 36),
+    clip: breast("#e8e1d4", 116, 146, 34, 24) + streaks("#7a6a5a", [[104, 146], [120, 150], [134, 144]]) + hood("#c4473a", 64, 28) + breast("#c4473a", 124, 116, 26, 20),
+    wingExtra: bars("#d8cfc2", [110, 122]) },
+  "house-sparrow": { body: "#9a7b60", wing: "#8a5f43", beak: { len: 13, color: INK },
+    under: tail("#6f5644", 34),
+    clip: breast("#c9c4bc", 120, 134, 34, 38) + cap("#8d8f90", 78) + `<path d="M88 66 Q100 92 110 100" stroke="#8a4a2c" stroke-width="10" fill="none"/>` + cheek("#e9e5dc", 124, 98, 20, 11) + bib(INK, 132),
+    wingExtra: bars(CREAM, [116]) + `<path d="M66 100 l16 18 M78 96 l16 18" stroke="#3a2a20" stroke-width="3" stroke-linecap="round"/>` },
+  "lesser-goldfinch": { body: "#6f7f3a", wing: "#45472f", beak: { len: 12, color: "#6e6c66" },
+    under: tail("#2a2b2d", 30),
+    clip: breast("#e6cf3a", 118, 130, 38, 44) + cap("#1f2022", 72),
+    wingExtra: `<path d="M64 128 l28 -4" stroke="${CREAM}" stroke-width="5" stroke-linecap="round"/>` },
+  "little-grebe": { body: "#4a3b30", wing: "#3e322a", beak: { len: 12, color: INK }, perch: "water",
+    clip: cheek("#a5482f", 122, 104, 28, 22) + `<ellipse cx="138" cy="92" rx="5" ry="4" fill="#e2d36a"/>`,
+    eye: { color: "#e2d36a" } },
+  "orange-crowned-warbler": { body: "#9fa04a", wing: "#8d8e42", beak: { len: 12, color: "#4a4a40" },
+    under: tail("#8d8e42", 34),
+    clip: breast("#c9c25a", 120, 132, 34, 40) + streaks("#9a9440", [[110, 122], [128, 118], [118, 140], [134, 138]]) + eyeStripe("#7d7e3c", 3),
+    eye: { ring: "#e2dc9a" } },
+  "pacific-wren": { body: "#6b4e3a", wing: "#5e4433", beak: { len: 12, color: "#2f2622" },
+    under: `<path d="M60 118 L46 92 L58 88 L70 114 Z" fill="#5e4433"/>`,
+    clip: brow("#a8876a", 4) + `<g stroke="#3e2d22" stroke-width="2.5"><path d="M98 140 h40 M96 150 h40 M98 160 h32"/></g>`,
+    wingExtra: bars("#3e2d22", [104, 114, 124, 134]) },
+  "purple-finch": { body: "#8a6f68", wing: "#7a5f58", beak: { len: 13, color: "#8c8078" },
+    under: tail("#6f5a52", 34),
+    clip: hood("#b0475e", 66, 40) + breast("#c0607a", 122, 118, 30, 26) + belly("#efe6e2", 158, 30, 16),
+    wingExtra: bars("#d9b8bf", [110, 122]) },
+  "red-masked-parakeet": { body: "#4f9e4a", wing: "#448c40", beak: { len: 14, color: "#e8dcc0", hook: true },
+    under: tail("#4f9e4a", 90),
+    clip: cheek("#c23b2e", 120, 80, 32, 24),
+    eye: { ring: CREAM } },
+  "red-shouldered-hawk": { body: "#6b4a36", wing: "#2f2a26", beak: { len: 14, color: "#2a2522", hook: true, cere: "#d9b34a" },
+    under: `<path d="M58 140 L22 186 L38 192 L74 158 Z" fill="#2a2522"/><path d="M28 180 l12 6 M36 168 l12 6 M44 156 l12 6" stroke="${CREAM}" stroke-width="4"/>`,
+    clip: breast("#c0673e", 122, 130, 34, 40) + `<g stroke="${CREAM}" stroke-width="3"><path d="M100 120 h44 M98 132 h48 M100 144 h42 M104 156 h32"/></g>` + streaks("#4a3326", [[104, 62], [118, 58], [132, 66]]),
+    wingExtra: `<ellipse cx="88" cy="98" rx="12" ry="9" fill="#b0583a"/>` + spots(CREAM, [[70, 116], [82, 124], [72, 134], [86, 138], [62, 126]]), eye: { color: "#6b3a22" } },
+  "red-whiskered-bulbul": { body: "#6a5a4c", wing: "#7f6c5b", beak: { len: 15, color: INK },
+    under: tail("#544638", 52) + `<ellipse cx="62" cy="162" rx="12" ry="8" fill="#c23b2e"/>`,
+    clip: hood("#232527", 62, 34) + breast("#f1ece2", 122, 118, 30, 40) + cheek("#f1ece2", 124, 100, 22, 9) + `<path d="M98 104 Q100 124 106 136" stroke="#232527" stroke-width="7" fill="none"/>`,
+    over: crest("#232527", "spike") + `<circle cx="128" cy="92" r="6" fill="#c23b2e"/>` },
+  "ring-billed-gull": { body: "#f1f0ec", wing: "#b3bac0", beak: { len: 18, color: "#e2c34a", thick: true }, perch: "water",
+    clip: `<path d="M30 30 H70 Q60 90 54 170 H30 Z" fill="#b3bac0"/>`,
+    wingExtra: `<path d="M56 128 Q68 140 82 144 L70 150 Z" fill="${INK}"/><circle cx="66" cy="140" r="3" fill="${CREAM}"/>`,
+    over: `<path d="M152 80 L152 92" stroke="${INK}" stroke-width="4"/>`, eye: { color: "#e2c34a" } },
+  "song-sparrow": { body: "#8a6447", wing: "#b47d57", beak: { len: 15, color: "#8c7d72" },
+    under: tail("#6f4f38", 40),
+    clip: breast("#e8dcc5", 118, 128, 36, 40) + `<path d="M106 68 Q124 60 146 70" stroke="#d8c7a8" stroke-width="7" fill="none"/>` + streaks("#6b4630", [[106, 112], [120, 106], [134, 112], [112, 132], [128, 130]]) + `<circle cx="121" cy="124" r="6" fill="#6b4630"/><path d="M128 96 l14 -4" stroke="#6b4630" stroke-width="4"/>`,
+    wingExtra: `<path d="M66 100 l18 22 M78 96 l18 22 M70 116 l14 18" stroke="#6b4630" stroke-width="3" stroke-linecap="round"/>` },
+  "spotted-towhee": { body: "#222325", wing: "#2c2d30", beak: { len: 14, color: INK },
+    under: tail("#222325", 64, CREAM),
+    clip: `<ellipse cx="100" cy="140" rx="22" ry="22" fill="#b85a35"/>` + belly("#f1eee8", 158, 22, 16) + breast("#f1eee8", 128, 150, 16, 18),
+    wingExtra: spots(CREAM, [[70, 106], [84, 112], [72, 124], [88, 128], [78, 138]]), eye: { color: "#c23b2e" } },
+  "stellers-jay": { body: "#3f628f", wing: "#5d86bd", beak: { len: 20, color: INK },
+    under: tail("#3f628f", 70) + `<path d="M28 172 l10 8 M40 162 l10 8" stroke="${INK}" stroke-width="3"/>`,
+    clip: hood("#26292b", 62, 42),
+    wingExtra: `<path d="M66 108 l26 -6 M66 120 l28 -6 M68 132 l26 -6" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+    over: `<path d="M116 70 l8 -4 M128 70 l6 -2" stroke="#9fc0e6" stroke-width="3" stroke-linecap="round"/>` + crest("#26292b", "double") },
+  "swinhoes-white-eye": { body: "#9bb040", wing: "#879a38", beak: { len: 12, color: INK },
+    under: tail("#7d9036", 32),
+    clip: breast("#ecebe2", 118, 144, 34, 30) + cheek("#e8d43a", 128, 106, 22, 12) + `<ellipse cx="92" cy="142" rx="14" ry="14" fill="#b9b8ae"/>`,
+    eye: { ring: CREAM } },
+  "western-bluebird": { body: "#4b6fa6", wing: "#6f95c9", beak: { len: 14, color: INK },
+    under: tail("#3c5c8e", 40),
+    clip: breast("#c06f45", 122, 124, 32, 32) + belly("#c8c9c6", 160, 30, 14) },
+  "white-crowned-sparrow": { body: "#9a8a76", wing: "#8a6f55", beak: { len: 13, color: "#e3a25a" },
+    under: tail("#7a6a58", 40),
+    clip: breast("#bdbfbe", 120, 134, 36, 40) + cap("#232527", 82) + `<path d="M96 60 Q118 52 142 60" stroke="${CREAM}" stroke-width="6" fill="none"/>` + brow(CREAM, 5) + eyeStripe("#232527", 4),
+    wingExtra: bars(CREAM, [110, 122]) },
+  "wilsons-warbler": { body: "#a5a03a", wing: "#94902f", beak: { len: 10, color: "#4a4630" },
+    under: tail("#94902f", 34),
+    clip: breast("#e2cd3a", 118, 126, 40, 46) + `<ellipse cx="116" cy="58" rx="24" ry="12" fill="#1f2022"/>` },
 };
 
 // Display names, used by the review page.
 export const names = {
+  "allens-hummingbird": "Allen’s Hummingbird",
+  "american-robin": "American Robin",
+  "annas-hummingbird": "Anna’s Hummingbird",
+  "barn-swallow": "Barn Swallow",
+  "bewicks-wren": "Bewick’s Wren",
+  "black-capped-chickadee": "Black-capped Chickadee",
+  "black-phoebe": "Black Phoebe",
+  "blyths-leaf-warbler": "Blyth’s Leaf Warbler",
+  "dark-eyed-junco": "Dark-eyed Junco",
+  "eurasian-tree-sparrow": "Eurasian Tree Sparrow",
+  "house-finch": "House Finch",
+  "house-sparrow": "House Sparrow",
+  "lesser-goldfinch": "Lesser Goldfinch",
+  "little-grebe": "Little Grebe",
+  "orange-crowned-warbler": "Orange-crowned Warbler",
+  "pacific-wren": "Pacific Wren",
+  "purple-finch": "Purple Finch",
+  "red-masked-parakeet": "Red-masked Parakeet",
+  "red-shouldered-hawk": "Red-shouldered Hawk",
+  "red-whiskered-bulbul": "Red-whiskered Bulbul",
+  "ring-billed-gull": "Ring-billed Gull",
+  "song-sparrow": "Song Sparrow",
+  "spotted-towhee": "Spotted Towhee",
+  "stellers-jay": "Steller’s Jay",
+  "swinhoes-white-eye": "Swinhoe’s White-eye",
+  "western-bluebird": "Western Bluebird",
+  "white-crowned-sparrow": "White-crowned Sparrow",
+  "wilsons-warbler": "Wilson’s Warbler",
   "american-crow": "American Crow",
   "asian-tit": "Asian Tit",
   "black-kite": "Black Kite",
@@ -199,7 +337,7 @@ const perchFor = (kind) => ({
 const water = `<path d="M-10 160 Q20 152 50 160 T110 160 T170 160 T230 160 V200 H-10 Z" fill="#6f8f95" opacity=".85"/><path d="M14 176 q14 -6 28 0 M88 182 q14 -6 28 0 M150 174 q14 -6 28 0" stroke="#d8e4e2" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>`;
 
 // Returns the SVG markup for one bird. uid keeps ids unique when the same bird shows twice.
-export function birdSvg(slug, uid = "a", label = "") {
+export function birdSvg(slug, uid = "a", label = "", { perch: showPerch = true } = {}) {
   const b = drawings[slug];
   if (!b) return "";
   const id = `bird-${slug}-${uid}`;
@@ -212,7 +350,9 @@ export function birdSvg(slug, uid = "a", label = "") {
     ? `<path d="M${bx} ${top} Q${bx + beak.len + 4} ${top - 2} ${bx + beak.len} ${mid + 6} Q${bx + beak.len * 0.6} ${mid} ${bx} ${bot} Z" fill="${beak.color}"/>` +
       (beak.cere ? `<path d="M${bx - 2} ${top} Q${bx + 5} ${top - 2} ${bx + 6} ${mid - 2} L${bx - 2} ${mid} Z" fill="${beak.cere}"/>` : "")
     : beak.len ? `<path d="M${bx} ${top} L${bx} ${bot} L${bx + beak.len} ${mid} Z" fill="${beak.color}"/>` : "";
-  const wing = `<ellipse cx="80" cy="116" rx="27" ry="31" transform="rotate(17 80 116)" fill="${b.wing}"/>`;
+  const wing = b.wingShape
+    ? `<ellipse cx="74" cy="112" rx="13" ry="38" transform="rotate(32 74 112)" fill="${b.wing}"/>`
+    : `<ellipse cx="80" cy="116" rx="27" ry="31" transform="rotate(17 80 116)" fill="${b.wing}"/>`;
   const eye = b.eye || {};
   const ex = X(123), ey = Y(80);
   const eyeSvg = (eye.ring ? `<circle cx="${ex}" cy="${ey}" r="8" fill="${eye.ring}"/>` : "") +
@@ -223,7 +363,7 @@ export function birdSvg(slug, uid = "a", label = "") {
   return `<svg viewBox="0 0 200 200" ${a11y} focusable="false" xmlns="http://www.w3.org/2000/svg">
 <defs><clipPath id="${id}c"><path d="${BODY}"/></clipPath>
 <mask id="${id}m"><rect width="200" height="200" fill="#000"/><path d="${BODY}" fill="#fff"/><path d="${BODY}" fill="#000" transform="translate(-11 -7)"/></mask></defs>
-${perchFor(perch)}
+${showPerch ? perchFor(perch) : ""}
 <g transform="translate(16 ${perch === "water" ? 14 : 24}) scale(.84) rotate(-7 95 108)">
 <g transform="translate(95 108) scale(${w} ${h}) translate(-95 -108)">
 ${perch === "water" ? "" : b.under || ""}
