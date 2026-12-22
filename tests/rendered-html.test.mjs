@@ -60,6 +60,14 @@ test("keeps the public field journal assets and accessibility hooks intact", asy
       "CN-53": [74.6, 34.5],
       "CN-44": [78, 35.7],
       "HK-": [78.2, 36.2],
+      "CN-31": [79.5, 30.7],
+      "CN-32": [78.8, 29.6],
+      "KR-11": [80.2, 26.7],
+      "JP-25": [82.8, 28.4],
+      "JP-26": [82.8, 28.4],
+      "JP-27": [82.8, 28.4],
+      "JP-29": [82.8, 28.4],
+      "JP-13": [83.7, 27.9],
     },
   );
   await access(new URL("../public/world-map.png", import.meta.url));

@@ -2,6 +2,7 @@
 
 import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
+import { hasDrawing } from "../app/bird-art.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -161,7 +162,7 @@ function blockerMessages(blockers) {
   if (blockers.invalidRows.length) messages.push(`Invalid rows: ${blockers.invalidRows.join(", ")}`);
   if (blockers.unknownRegionCodes.length) messages.push(`Unmapped region codes: ${blockers.unknownRegionCodes.join(", ")}`);
   if (blockers.missingNotes.length) messages.push(`Bird notes needed: ${blockers.missingNotes.join(", ")}`);
-  if (blockers.missingPortraits.length) messages.push(`Portraits needed: ${blockers.missingPortraits.join(", ")}`);
+  if (blockers.missingPortraits.length) messages.push(`Drawings needed (add them to app/bird-art.mjs): ${blockers.missingPortraits.join(", ")}`);
   return messages;
 }
 
@@ -184,7 +185,7 @@ async function main() {
     readFile(curationPath, "utf8"),
   ]);
   const curation = JSON.parse(curationText);
-  const result = aggregateExport(csvText, curation, (slug) => existsSync(path.join(projectRoot, "public", "birds", `${slug}.jpg`)));
+  const result = aggregateExport(csvText, curation, (slug) => hasDrawing(slug) || existsSync(path.join(projectRoot, "public", "birds", `${slug}.jpg`)));
   const messages = blockerMessages(result.blockers);
   const output = renderModule(result);
   const current = existsSync(outputPath) ? await readFile(outputPath, "utf8") : "";
