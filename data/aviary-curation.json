@@ -5,7 +5,15 @@
     "US-NY": { "name": "New York", "tone": "blue", "x": 28.6, "y": 23.4, "order": 3 },
     "CN-53": { "name": "Yunnan", "tone": "moss", "x": 74.6, "y": 34.5, "order": 4 },
     "CN-44": { "name": "Guangdong", "tone": "gold", "x": 78, "y": 35.7, "order": 5 },
-    "HK-": { "name": "Hong Kong", "tone": "rose", "x": 78.2, "y": 36.2, "order": 6 }
+    "HK-": { "name": "Hong Kong", "tone": "rose", "x": 78.2, "y": 36.2, "order": 6 },
+    "CN-31": { "name": "Shanghai", "tone": "plum", "x": 79.5, "y": 30.7, "order": 7 },
+    "CN-32": { "name": "Jiangsu", "tone": "teal", "x": 78.8, "y": 29.6, "order": 8 },
+    "KR-11": { "name": "Seoul", "tone": "ink", "x": 80.2, "y": 26.7, "order": 9 },
+    "JP-25": { "name": "Kansai", "tone": "sand", "x": 82.8, "y": 28.4, "order": 10 },
+    "JP-26": { "name": "Kansai", "tone": "sand", "x": 82.8, "y": 28.4, "order": 10 },
+    "JP-27": { "name": "Kansai", "tone": "sand", "x": 82.8, "y": 28.4, "order": 10 },
+    "JP-29": { "name": "Kansai", "tone": "sand", "x": 82.8, "y": 28.4, "order": 10 },
+    "JP-13": { "name": "Tokyo", "tone": "fern", "x": 83.7, "y": 27.9, "order": 11 }
   },
   "birdNotes": {
     "Allen's Hummingbird": "A compact coppery-and-green hummingbird of coastal scrub, with narrow outer tail feathers.",

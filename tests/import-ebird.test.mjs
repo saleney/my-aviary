@@ -51,3 +51,22 @@ test("blocks unknown regions before publishing", () => {
   assert.deepEqual(result.blockers.unknownRegionCodes, ["XX-00"]);
   assert.equal(result.stats.encounters, 0);
 });
+
+test("several region codes can share one broad pin", () => {
+  const shared = {
+    regions: {
+      "JP-26": { name: "Kansai", tone: "sand", x: 82.8, y: 28.4, order: 1 },
+      "JP-27": { name: "Kansai", tone: "sand", x: 82.8, y: 28.4, order: 1 },
+    },
+    birdNotes: { "Brown-eared Bulbul": "A field note." },
+  };
+  const csv = [
+    "Common Name,Scientific Name,State/Province,Date",
+    "Brown-eared Bulbul,Hypsipetes amaurotis,JP-26,2026-11-10",
+    "Brown-eared Bulbul,Hypsipetes amaurotis,JP-27,2026-11-12",
+  ].join("\n");
+  const result = aggregateExport(csv, shared);
+  assert.deepEqual(result.journeys, [{ name: "Kansai", count: 2, tone: "sand", x: 82.8, y: 28.4 }]);
+  assert.equal(result.stats.regions, 1);
+  assert.deepEqual(result.birds[0].regions, ["Kansai"]);
+});

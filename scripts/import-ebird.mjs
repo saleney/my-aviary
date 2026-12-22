@@ -112,6 +112,8 @@ export function aggregateExport(csvText, curation, portraitExists = () => true) 
   const journeys = Object.values(curation.regions)
     .sort((a, b) => a.order - b.order)
     .filter((region) => regionCounts.has(region.name))
+    // Several region codes can share one broad pin (for example the Kansai prefectures).
+    .filter((region, index, list) => list.findIndex((other) => other.name === region.name) === index)
     .map(({ name, tone, x, y }) => ({ name, count: regionCounts.get(name), tone, x, y }));
 
   const years = birds.map((bird) => Number(bird.first.slice(0, 4)));

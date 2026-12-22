@@ -38,3 +38,28 @@
 .detailBlurb{font-family:'Cormorant Garamond',Georgia,serif;color:#5f605a}
 .journal footer p a{color:#c98766}
 @media(max-width:720px){.jhero::before{top:98px}.placesHead::before,.guide::before{font-size:8px}.mapPopup{max-height:76%}}
+
+/* Map pins for the November 2026 trip. East Asia is crowded, so each label there is placed by hand. */
+.mapPin.plum{background:#8a6a86}.mapPin.teal{background:#5f8f8a}.mapPin.ink{background:#4f5d6b}.mapPin.sand{background:#c7a77a}.mapPin.fern{background:#6f7f4f}
+.mapPin[data-place="Seoul"] span{left:50%;right:auto;top:-30px;transform:translateX(-50%)}
+.mapPin[data-place="Jiangsu"] span{left:auto;right:22px;top:-14px;transform:none}
+.mapPin[data-place="Shanghai"] span{left:22px;right:auto;top:12px;transform:none}
+.mapPin[data-place="Kansai"] span{left:22px;right:auto;top:-4px;transform:none}
+.mapPin[data-place="Tokyo"] span{left:16px;right:auto;top:-28px;transform:none}
+@media(max-width:720px){
+  .mapPin[data-place="Seoul"] span{top:-22px}
+  .mapPin[data-place="Tokyo"] span{left:19px;top:-22px}
+  .mapPin[data-place="Kansai"] span{left:19px;top:0}
+  .mapPin[data-place="Jiangsu"] span{left:auto;right:34px;top:-13px}
+  .mapPin[data-place="Shanghai"] span{left:auto;right:36px;top:7px}
+  .mapPin[data-place="Yunnan"] span{left:auto;right:20px;top:23px}
+  .mapPin[data-place="Guangdong"] span{left:auto;right:31px;top:43px}
+  .mapPin[data-place="Hong Kong"] span{left:auto;right:32px;top:64px;transform:none}
+  .mapPin[data-place="New York"] span{left:20px;top:-6px}
+}
+@media(max-width:360px){
+  .mapPin[data-place="Kansai"] span{left:-17px;top:32px}
+  .mapPin[data-place="Tokyo"] span{left:-20px;top:54px}
+  .mapPin[data-place="New York"] span{left:16px}
+  .mapPin[data-place="Jiangsu"] span{right:30px}
+}
