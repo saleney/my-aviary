@@ -68,3 +68,10 @@ html{scroll-behavior:smooth;scroll-snap-type:y proximity}.scrollChapter{min-heig
 @media(max-width:720px){.jnav>div .playgroundLink{display:inline-flex;font-size:9px}.jnav{gap:12px}}
 @media(prefers-reduced-motion:reduce){.journal *,.journal *::before,.journal *::after{animation:none!important;transition:none!important}}
 .birdDrawing,.birdDrawing svg{display:block;width:100%;height:100%}
+
+/* Less template-like (Dec 2026): no spaced-out capitals, no labels under 12px, no numbers on the region list. */
+:root .journal .jbrand,:root .journal .kicker,:root .journal .stats small,:root .journal .resultCount,:root .journal .index,:root .journal .speciesCopy>small,:root .journal .view,:root .journal .journeyRow small,:root .journal .closing>p:last-child,:root .journal .detailArt>span,:root .journal .detailBody dt,:root .journal .yearTrail b,:root .journal .journeyMeasure,:root .journal .placeAll,:root .journal .placeNumbers small,:root .journal .mapPopupStats span{text-transform:none;letter-spacing:normal;font-size:12px}
+:root .journal .jbrand{font-size:13px}
+:root .journal .journeyRow{grid-template-columns:140px 1fr 55px}
+@media(max-width:430px){:root .journal .journeyRow{grid-template-columns:100px 1fr 28px}}
+:root .journal .jnav{letter-spacing:normal}

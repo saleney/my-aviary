@@ -20,7 +20,7 @@ test("server-renders the Aviary experience", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /THE AVIARY/);
+  assert.match(html, /class="jbrand">The Aviary</);
   assert.match(html, /Birds I.ve met/);
   assert.match(html, />57<\/b><small>species<\/small>/);
   assert.match(html, />148<\/b><small>encounters<\/small>/);

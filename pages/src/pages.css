@@ -17,9 +17,9 @@
 @media(max-width:720px){.mapPin.rose span{left:auto;right:22px;top:38px;transform:none}}
 
 /* Checkout continuation: Aviary as an observational field-study room. */
-.jhero::before{content:"FIELD NOTE / OBSERVED";position:absolute;z-index:2;left:clamp(22px,7vw,105px);top:116px;font:500 9px/1.4 'Recursive', ui-monospace, monospace;letter-spacing:.16em;color:#72736c}
+
 .places{background:#e7e3d9}
-.placesHead::before{content:"ENCOUNTER MAP / BROAD REGIONS";display:block;margin-bottom:18px;font:500 9px/1.4 'Recursive', ui-monospace, monospace;letter-spacing:.15em;color:#72736c}
+
 .placesHead h2{font-family:'Spectral', Georgia, serif;font-weight:400;color:#252622}
 .mapShell{border-color:#25262230;background:#d9ddd2}
 .encounterMap{background:#d9ddd2}
@@ -31,7 +31,7 @@
 .mapPopup{background:#252622;color:#f0efeb;box-shadow:0 22px 60px #25262238}
 .mapPopup .kicker,.mapBirdLink span{color:#c98766}
 .mapPopupStats b,.mapPopup li{font-family:'Spectral', Georgia, serif;font-weight:400}
-.guide::before{content:"SPECIMEN INDEX / FIELD GUIDE";display:block;margin-bottom:18px;font:500 9px/1.4 'Recursive', ui-monospace, monospace;letter-spacing:.15em;color:#72736c}
+
 .toolbar .birdPicker{font-family:'Spectral', Georgia, serif;color:#252622;border-color:#2526222a}
 .toolbar .regionPicker,.toolbar select{border-color:#2526222a;color:#252622}
 .journeyMeasure,.yearTrail b{font-family:'Recursive', ui-monospace, monospace;font-weight:500}
