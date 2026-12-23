@@ -18,7 +18,7 @@ export function generateMetadata(): Metadata {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
   const image = `${origin}${basePath}/og.png`;
   const icon = `${origin}${basePath}/favicon.svg`;
-  const title = "The Aviary — Birds I’ve met along the way";
+  const title = "The Aviary";
   const description = `A field journal of ${aviaryStats.encounters} encounters, ${aviaryStats.species} species, and ${aviaryStats.regions} broad regions—grown from Merlin and eBird.`;
   return { title, description, icons:{icon,shortcut:icon}, openGraph:{title,description,images:[{url:image,width:1730,height:909,alt:"The Aviary field journal"}]}, twitter:{card:"summary_large_image",title,description,images:[image]} };
 }
