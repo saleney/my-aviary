@@ -9,12 +9,11 @@ const fmt=(date:string)=>new Date(`${date}T12:00:00`).toLocaleDateString("en-US"
 const numberWord=(value:number)=>["zero","one","two","three","four","five","six","seven","eight","nine","ten"][value]??String(value);
 const assetBase=process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const slugFor=(bird:Bird)=>bird.name.toLowerCase().replace(/[’']/g,"").replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
-const imageFor=(bird:Bird)=>`${assetBase}/birds/${slugFor(bird)}.jpg`;
-// Birds drawn in code (app/bird-art.mjs) show their drawing; the others keep their image until they are drawn.
+// Every bird is drawn in code (app/bird-art.mjs). The old AI portraits were removed on 22 Dec 2026 (Salene: "Delete them").
 function BirdArt({bird,uid,label,lazy}:{bird:Bird;uid:string;label?:string;lazy?:boolean}){
   const slug=slugFor(bird);
-  if(hasDrawing(slug))return <span className="birdDrawing" dangerouslySetInnerHTML={{__html:birdSvg(slug,uid,label??"")}}/>;
-  return <img src={imageFor(bird)} alt={label??""} loading={lazy?"lazy":undefined}/>;
+  if(!hasDrawing(slug))return null;
+  return <span className="birdDrawing" dangerouslySetInnerHTML={{__html:birdSvg(slug,uid,label??"")}}/>;
 }
 
 export default function AviaryJournal(){

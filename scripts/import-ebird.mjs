@@ -185,7 +185,7 @@ async function main() {
     readFile(curationPath, "utf8"),
   ]);
   const curation = JSON.parse(curationText);
-  const result = aggregateExport(csvText, curation, (slug) => hasDrawing(slug) || existsSync(path.join(projectRoot, "public", "birds", `${slug}.jpg`)));
+  const result = aggregateExport(csvText, curation, (slug) => hasDrawing(slug));
   const messages = blockerMessages(result.blockers);
   const output = renderModule(result);
   const current = existsSync(outputPath) ? await readFile(outputPath, "utf8") : "";

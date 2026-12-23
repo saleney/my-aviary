@@ -71,6 +71,5 @@ test("keeps the public field journal assets and accessibility hooks intact", asy
     },
   );
   await access(new URL("../public/world-map.png", import.meta.url));
-  await access(new URL("../public/birds/american-robin.jpg", import.meta.url));
   await access(new URL("../public/og.png", import.meta.url));
 });
